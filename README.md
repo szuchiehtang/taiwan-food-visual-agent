@@ -21,11 +21,11 @@
 ## 2. 製作流程
 
 ```mermaid
-flowchart LR
- A[主題] --> B[notes / Markdown]
- B -->|Skill 01| C[html / 單頁網頁]
- C -->|Skill 02| D[png / 最終圖像]
- D --> E[品質檢查]
+graph TD
+    A["使用者輸入主題"] --> B["notes：Markdown 內容筆記"]
+    B -->|Skill 01| C["html：單頁網頁"]
+    C -->|Skill 02| D["png：最終圖像"]
+    D --> E["品質檢查"]
 ```
 
 先在 ChatGPT 專案中討論風格，制定 Agent 主指示及兩個 Skill 的文字規則，再依序生成內容筆記、無裝飾插畫的單頁 HTML，以及加入插畫的 PNG。這是對話式工作流程，並非已安裝的原生 Skill 或獨立部署的 Agent。
